@@ -1,0 +1,36 @@
+# Environment variables and device credentials
+.env
+.env.*
+!.env.example
+BuildGuardAI_Hardware/config/webcam_credentials.json
+BuildGuardAI_Hardware/config/device_credentials.json
+
+# Node / Frontend dependencies and build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local SQLite databases and logs
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# Runtime generated media storage and downloaded model weights
+backend/storage/
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
